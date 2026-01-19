@@ -68,8 +68,8 @@ public class StrategySelector {
 	public static WritingRepositoryStrategy getWritingStrategy(String url, AuthenticationProvider authenticationProvider, File tempDir) {
 		WritingRepositoryStrategy repository;
 
-		if (url.toLowerCase().startsWith("http:")) {
-			throw new UnsupportedOperationException("There is no WritingRepositoryStrategy for http-Repositorys");
+		if (url.toLowerCase().startsWith("http:") || url.toLowerCase().startsWith("https:")) {
+			throw new UnsupportedOperationException("There is no WritingRepositoryStrategy for http(s)-Repositories");
 		} else if (url.toLowerCase().startsWith("ssh:")) {
 			repository = new SFTPRepositoryStrategy(url, authenticationProvider, tempDir);
 		} else {

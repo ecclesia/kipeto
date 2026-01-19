@@ -5,5 +5,6 @@ target/
 */.classpath
 */.settings/
 */*.prefs
+.idea/*
 
 .project

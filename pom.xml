@@ -3,7 +3,7 @@
 	<name>Kipeto Parent</name>
 	<groupId>de.ecclesia.kipeto</groupId>
 	<artifactId>kipeto-parent</artifactId>
-	<version>1.0.3-SNAPSHOT</version>
+	<version>1.0.4-SNAPSHOT</version>
 	<packaging>pom</packaging>
 	<description>An agile software deployment system</description>
 	<url>http://github.com/ecclesia/kipeto</url>
