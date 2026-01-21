@@ -77,7 +77,7 @@ public class RepositoryResolver {
 			} catch (MalformedURLException e) {
 				url = new File(defaultRepositoryUrl).toURI().toURL();
 			}
-			if (!url.getProtocol().equals("http")) {
+			if (!url.getProtocol().equals("http") && !url.getProtocol().equals("https")) {
 				log.info("Resolving repository-config not implemented for protocol {} yet", url.getProtocol());
 				return defaultRepositoryUrl;
 			}
